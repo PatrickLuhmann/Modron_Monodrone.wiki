@@ -2,5 +2,5 @@ Samples
 * Button Response
 * Drawing
 * Bitmap
-* Animated Bitmap Objects
+* [[Animated Bitmap Objects|animated-bitmap-objects]]
 
