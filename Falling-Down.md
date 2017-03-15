@@ -17,3 +17,19 @@ Possible Game Extensions
   * Obstacles appear and disappear
   * Obstacles that can be moved by the player, possibly only after being "activated" in some manner
 
+
+# Design
+The activity uses a custom Runnable SurfaceView to handle updating the game state and drawing the game objects.
+
+A custom SimpleOnGestureListener is defined to handle touch events.
+
+There is one game field. It is divided into two sections. At the top is the scoreboard, and below it is the play area.
+* The score area is small, maybe 15% - 20% of the screen (vertically).
+* The play area takes up the rest of the screen.
+
+The score area displays the number of balls that the user has caught.
+
+The play area has a paddle at the bottom. The paddle is a simple rectangle of about 20% the width of the screen.
+
+The ball starts at the top of the play area and falls to the bottom. The ball should be small, probably less than 10% of the width of the play area.
+
