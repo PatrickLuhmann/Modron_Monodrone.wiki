@@ -21,7 +21,7 @@ Possible Game Extensions
 # Design
 The activity uses a custom Runnable SurfaceView to handle updating the game state and drawing the game objects.
 
-A custom SimpleOnGestureListener is defined to handle touch events.
+It turns out that SimpleOnGestureListener was not sufficient for handling paddle movement. The built-in gestures did not have a concept of DOWN + MOVE around + UP. Instead, View.onTouchEvent() parses the events and keeps track of whether the paddle is being moved or not.
 
 There is one game field. It is divided into two sections. At the top is the scoreboard, and below it is the play area.
 * The score area is small, maybe 15% - 20% of the screen (vertically).
@@ -32,4 +32,6 @@ The score area displays the number of balls that the user has caught.
 The play area has a paddle at the bottom. The paddle is a simple rectangle of about 20% the width of the screen.
 
 The ball starts at the top of the play area and falls to the bottom. The ball should be small, probably less than 10% of the width of the play area.
+
+Need to come up with rules on how the movement of the paddle can change the movement of the ball. Historically, I believe that the velocity of the paddle was somehow transferred to the ball. This will probably require experimentation to find something that looks good.
 
