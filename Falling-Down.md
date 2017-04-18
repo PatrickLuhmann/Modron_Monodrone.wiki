@@ -31,7 +31,7 @@ The score area displays the number of balls that the user has caught.
 
 The play area has a paddle at the bottom. The paddle is a simple rectangle of about 20% the width of the screen.
 
-The ball starts at the top of the play area and falls to the bottom. The ball should be small, probably less than 10% of the width of the play area.
+The ball starts at the top of the play area and falls to the bottom. The ball should be small, probably less than 10% of the width of the play area. The ball could have constant velocity, but that seems too boring. Instead, I will implement sources of gravity. The obvious source is the "ground" represented by the bottom of the screen. This should apply a constant acceleration on the ball. Other sources of gravity could be added on the play area to make motion interesting. There could also be objects that change the velocity of the ball when there is a collision.
 
 Need to come up with rules on how the movement of the paddle can change the movement of the ball. Historically, I believe that the velocity of the paddle was somehow transferred to the ball. This will probably require experimentation to find something that looks good.
 
