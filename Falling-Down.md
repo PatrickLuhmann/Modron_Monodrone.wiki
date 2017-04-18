@@ -37,8 +37,8 @@ Need to come up with rules on how the movement of the paddle can change the move
 
 I feel like there needs to be multiple lists of objects.
 * all objects - just for bookkeeping?
-* objects that apply a gravity effect
-* objects that are affected by gravity - is the ground considered an object?
+* objects that apply a gravity effect - is the ground considered an object?
+* objects that are affected by gravity
 * objects that move on their own - i.e. not stationary and not moved by the player
 
 
